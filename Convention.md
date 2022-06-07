@@ -21,8 +21,7 @@
 - boolean형을 return하는 함수는 앞에 check를 붙인다.
 
 ### 스타일
-
-- 스타일 사이의 구분자는 -를 사용한다.
+- 공통 스타일 속성, 변수는 메인 Stylesheet에 정의
 
 ## 🙄 Issue Conventions
 - Issue 내용은 Todo-List 형식으로 작성한다.
